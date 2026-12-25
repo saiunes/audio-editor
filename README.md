@@ -6,6 +6,10 @@ Record a voiceover, edit a podcast or separate a recording into vocals and instr
 
 Sign in to **SAIUNES** to use the editor in your browser. This repository contains the guide only.
 
+![After Hours audio project with four colored waveform tracks and the clip inspector](https://github.com/user-attachments/assets/05b4405e-de15-4e8c-922a-cc6086616b18)
+
+*After Hours audio project with four colored waveform tracks and the clip inspector.*
+
 ## Mix a podcast intro under a voice
 
 1. Record the introduction on one track and place your theme on a second track.
@@ -13,7 +17,7 @@ Sign in to **SAIUNES** to use the editor in your browser. This repository contai
 3. Bring the music back in. Lower its gain just before the first word and raise it again after the last sentence.
 4. Check the loudest section on the master meter. Export a WAV master and an MP3 listening copy.
 
-## Tools and features
+## Online audio editing and recording tools
 
 | Task | What you can do |
 | --- | --- |
@@ -32,6 +36,20 @@ Sign in to **SAIUNES** to use the editor in your browser. This repository contai
 
 > [!TIP]
 > Compare a short passage with noise reduction on and off. Listen to the ends of words before applying the same settings across the full recording.
+
+## What you can make
+
+Record a voiceover with a count-in, trim a podcast interview at waveform peaks and use fades to join takes. Export individual tracks if you plan to continue the mix elsewhere.
+
+## Common questions
+
+### Can I edit an MP3 or separate its vocals?
+
+You can open an MP3, trim it, mix it and export a new copy. Local stem separation can produce vocal, drums, bass and other tracks from the mix. Results depend on the source.
+
+### When should I export WAV instead of MP3?
+
+Keep WAV for an uncompressed master you intend to revise. Use MP3 or another compressed format for a smaller listening copy.
 
 ---
 
