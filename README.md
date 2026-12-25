@@ -4,7 +4,7 @@
 
 Record a voiceover, edit a podcast or separate a recording into vocals and instruments. The online audio editor combines a 48 kHz timeline with a mixer, a spectrogram and recording tools.
 
-Sign in to **SAIUNES** to use the editor in your browser. This repository contains the guide only.
+You can use **SAIUNES** Audio Editor for free in your browser.
 
 ![After Hours audio project with four colored waveform tracks and the clip inspector](https://github.com/user-attachments/assets/05b4405e-de15-4e8c-922a-cc6086616b18)
 
